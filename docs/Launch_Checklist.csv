@@ -1,0 +1,6 @@
+﻿Name,Due Date,Notes,Owner,Priority,Status
+实现mcp_server.py,,search_knowledge_base + list_documents,,Medium,Done
+完成PRD & 架构设计,,包含技术选型、数据流、接入方式,,High,Done
+配置Claude Desktop MCP,,echo-rag接入成功,,Medium,Done
+搭建项目目录结构,,echo-rag/ 完整目录,,High,Done
+实现ingest.py、query.py、api.py、index.html,,,,High,Done

@@ -1,0 +1,10 @@
+.env
+storage/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ignore all user content under documents/, but keep the folder scaffolding
+# (articles/, notes/, pdfs/) via .gitkeep files so a fresh clone has the expected layout.
+documents/**/*
+!documents/**/.gitkeep
